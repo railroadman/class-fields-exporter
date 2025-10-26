@@ -1,0 +1,49 @@
+[ {
+  "qualifiedName" : "com.example.classjson.Config",
+  "kind" : "class",
+  "fields" : [ {
+    "name" : "srcDir",
+    "type" : "Path",
+    "modifiers" : [ "private" ],
+    "annotations" : [ ]
+  }, {
+    "name" : "pkgPrefix",
+    "type" : "String",
+    "modifiers" : [ "private" ],
+    "annotations" : [ ]
+  }, {
+    "name" : "outFile",
+    "type" : "Path",
+    "modifiers" : [ "private" ],
+    "annotations" : [ ]
+  }, {
+    "name" : "excludeDirs",
+    "type" : "Set<String>",
+    "modifiers" : [ "private" ],
+    "annotations" : [ ]
+  }, {
+    "name" : "includeInterfaces",
+    "type" : "boolean",
+    "modifiers" : [ "private" ],
+    "annotations" : [ ]
+  }, {
+    "name" : "withAnnotations",
+    "type" : "boolean",
+    "modifiers" : [ "private" ],
+    "annotations" : [ ]
+  }, {
+    "name" : "withModifiers",
+    "type" : "boolean",
+    "modifiers" : [ "private" ],
+    "annotations" : [ ]
+  } ]
+}, {
+  "qualifiedName" : "com.example.classjson.Test",
+  "kind" : "class",
+  "fields" : [ {
+    "name" : "name",
+    "type" : "String",
+    "modifiers" : [ "private" ],
+    "annotations" : [ ]
+  } ]
+} ]
